@@ -1,0 +1,19 @@
+Package: BRANCH
+Title: Brain-wide Regional Analysis with Control for Hierarchy
+Version: 0.1.0
+Authors@R: person("Daniel", "Kessler", role = c("aut", "cre"),
+    email = "kesslerd@unc.edu")
+Description: Aggregates leaf p-values up a rooted tree and applies the
+    TreeBH procedure of Bogomolov et al. (2021) <doi:10.1093/biomet/asaa086>
+    to test families of hypotheses from the top down. Implements the BRANCH
+    workflow for whole-brain analysis described by Ishii et al. (2026) in
+    Neuron. The package can be used with any rooted tree of hypotheses.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports:
+    data.tree
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
